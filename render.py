@@ -65,13 +65,13 @@ def main():
     d.rounded_rectangle([96, 636, W - 96, 884], radius=28, fill=ACCENT)
     centered(d, 656, "GROWTH IDEA", font(BOLD, 32), (255, 226, 200))
     lines = [
-        "Give every new badge a one-tap invite",
-        "card that saves both friends' streaks",
-        "whenever either one checks in.",
+        "Give every new badge a one-tap",
+        "invite card that saves both friends'",
+        "streaks when either checks in.",
     ]
     y = 706
     for line in lines:
-        centered(d, y, line, font(BOLD, 42), (255, 255, 255))
+        centered(d, y, line, font(BOLD, 40), (255, 255, 255))
         y += 56
 
     img.save("entry.png", optimize=True)
